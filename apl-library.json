@@ -3,7 +3,7 @@
  "package": "gurulearn",
  "version": "1.0.0",
  "title": "مكتبة gurulearn للغة APL",
- "description": "مكتبة gurulearn للغة APL. كلمات عربية للغة APL تلف حزمة gurulearn.",
+ "description": "أدوات تعلّم آلي شاملة بأسماء عربية: مسارات المحادثة وجلساتها.",
  "entry": "gurulearn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
